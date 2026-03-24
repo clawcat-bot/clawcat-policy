@@ -16,4 +16,4 @@ The collected data is used exclusively to:
 We do not sell your personal data. Data is shared with Telegrram Messenger Inc. and Meta Platforms, Inc. only as necessary to provide the automation service.
 
 # 4. Data Retention & Deletion
-We store access tokens securely. You can revoee access at any time by contacting us at [:¥our Email] or by deauthorizing the app Šyour Threads/Instagram settings.
+We store access tokens securely. You can revok access at any time by contacting us at clawcat.bot@gmail.com or by deauthorizzing the app in your Threads/Instagram settings.
